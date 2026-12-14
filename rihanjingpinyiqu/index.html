@@ -1,0 +1,554 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日韩精品一区xxxx_日韩精品推荐与导览_日韩精品一区精选内容</title>
+<meta name="description" content="日韩精品一区xxxx品牌站，汇集日韩精品一区推荐的精选内容与专题导览，介绍日韩精品一区的选品逻辑、内容分类与使用体验。">
+<meta name="theme-color" content="#1f3a5f">
+<style>
+:root{
+  --brand:#1f3a5f;
+  --brand-2:#2f6f8f;
+  --accent:#e6a15c;
+  --ink:#1b2430;
+  --muted:#5a6675;
+  --line:#dfe6ee;
+  --bg:#f5f8fb;
+  --card:#ffffff;
+  --ok:#2f8f6b;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(31,58,95,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.6vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-weight:800;font-size:clamp(1rem,2.4vw,1.3rem);letter-spacing:.5px;color:var(--brand)}
+.logo span{color:var(--accent)}
+nav ul{list-style:none;display:flex;gap:1.2rem;margin:0;padding:0}
+nav a{font-size:.95rem;color:var(--ink);padding:.3rem .2rem;border-bottom:2px solid transparent}
+nav a:hover,nav a:focus{border-bottom-color:var(--accent);text-decoration:none}
+.nav-toggle{display:none;background:var(--brand);color:#fff;border:0;padding:.5rem .8rem;border-radius:10px;font-size:.95rem;cursor:pointer}
+.hero{
+  background:linear-gradient(135deg,#1f3a5f 0%,#2f6f8f 58%,#3f8fa6 100%);
+  color:#fff;padding:clamp(2.6rem,7vw,5rem) 0;
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-6vw;width:36vw;height:36vw;
+  background:radial-gradient(circle,rgba(230,161,92,.35),transparent 65%);
+}
+.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;position:relative;z-index:2}
+.hero h1{font-size:clamp(1.6rem,4.2vw,2.7rem);margin:0 0 1rem;line-height:1.35}
+.hero p{color:#e7f0f6;margin:0 0 1.5rem;max-width:44ch}
+.btn{display:inline-block;padding:.75rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;cursor:pointer;border:2px solid transparent;transition:.25s}
+.btn-primary{background:var(--accent);color:#2a1b08}
+.btn-primary:hover{background:#f0b375;text-decoration:none;color:#2a1b08}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;text-decoration:none}
+.hero-figure{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.28);border-radius:var(--radius);padding:1rem}
+.hero-figure img{border-radius:10px}
+.hero-figure figcaption{font-size:.8rem;color:#dce9f1;margin-top:.6rem}
+section{padding:clamp(2.4rem,6vw,4.4rem) 0}
+.sec-head{max-width:760px;margin-bottom:2rem}
+h2{font-size:clamp(1.3rem,3vw,1.9rem);color:var(--brand);margin:0 0 .7rem;line-height:1.4}
+h3{font-size:1.1rem;color:var(--brand-2);margin:1.4rem 0 .5rem}
+.lead{color:var(--muted);margin:0}
+.grid{display:grid;gap:1.3rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(31,58,95,.16)}
+.card h3{margin-top:0}
+.card p{color:var(--muted);margin:.4rem 0 .9rem;font-size:.94rem}
+.tag{display:inline-block;background:#eaf2f7;color:var(--brand-2);font-size:.78rem;padding:.15rem .6rem;border-radius:999px;margin-right:.35rem}
+.meta{font-size:.8rem;color:#7d8896}
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.4rem;align-items:center}
+.chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.4rem 1rem;font-size:.88rem;cursor:pointer;color:var(--muted);transition:.2s}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:.6rem}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .9rem;
+  font-size:.85rem;color:var(--muted);cursor:pointer;transition:.2s;display:inline-flex;gap:.35rem;align-items:center;
+}
+.act:hover{border-color:var(--accent);color:#a5611f}
+.act.on{background:#fdf1e3;border-color:var(--accent);color:#a5611f;font-weight:700}
+.timeline{list-style:none;padding:0;margin:0;border-left:3px solid #dbe6ef}
+.timeline li{padding:0 0 1.5rem 1.4rem;position:relative}
+.timeline li::before{content:"";position:absolute;left:-9px;top:.4rem;width:14px;height:14px;border-radius:50%;background:var(--accent);border:3px solid #fff}
+.timeline strong{color:var(--brand)}
+figure{margin:0}
+figure img{border-radius:var(--radius);border:1px solid var(--line)}
+figcaption{font-size:.82rem;color:#7d8896;margin-top:.5rem}
+.stat-row{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem .6rem}
+.stat b{display:block;font-size:clamp(1.3rem,3.4vw,1.9rem);color:var(--brand)}
+.stat span{font-size:.82rem;color:var(--muted)}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.8rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;font-weight:700;color:var(--brand);cursor:pointer;display:flex;justify-content:space-between;gap:1rem}
+.faq-q::after{content:"+";color:var(--accent);font-weight:800}
+.faq-item.open .faq-q::after{content:"–"}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--muted);font-size:.95rem}
+.faq-item.open .faq-a{display:block}
+.quote{border-left:4px solid var(--accent);background:#fff;padding:1rem 1.3rem;border-radius:0 var(--radius) var(--radius) 0;color:var(--muted);box-shadow:var(--shadow)}
+.list-plain{padding-left:1.2rem;color:var(--muted)}
+.list-plain li{margin-bottom:.5rem}
+footer.site{background:var(--brand);color:#d7e4ee;padding:2.6rem 0 1.4rem;font-size:.9rem}
+footer.site h3{color:#fff;font-size:1rem;margin-top:0}
+footer.site a{color:#cfe0ec}
+footer.site a:hover{color:var(--accent)}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:2rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.18);margin-top:1.8rem;padding-top:1rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;color:#b6cbd9}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translateX(-50%) translateY(120%);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  z-index:99;transition:transform .35s;box-shadow:0 8px 24px rgba(0,0,0,.28);max-width:90vw;
+}
+.toast.show{transform:translateX(-50%) translateY(0)}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand-2);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:90;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+@media (max-width:1024px){
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .g3,.g2{grid-template-columns:1fr}
+  .stat-row{grid-template-columns:repeat(2,1fr)}
+  .nav-toggle{display:block}
+  nav ul{
+    display:none;flex-direction:column;gap:0;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 0;box-shadow:var(--shadow);
+  }
+  nav ul.open{display:flex}
+  nav a{display:block;padding:.7rem 6vw;border-bottom:1px solid var(--line)}
+  .nav-bar{position:relative}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <div class="logo">日韩精品一区<span>xxxx</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">栏目概览</a></li>
+        <li><a href="#picks">精选推荐</a></li>
+        <li><a href="#guide">选品逻辑</a></li>
+        <li><a href="#scene">使用场景</a></li>
+        <li><a href="#notes">专题资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="intro">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>日韩精品一区xxxx：日韩精品内容导览与选品专栏</h1>
+      <p>日韩精品一区xxxx以内容导览为核心，围绕日韩精品一区的栏目划分、选题标准与浏览体验进行整理，帮助读者在较短时间内了解这一站内板块的整体面貌与常见使用方式。</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="#picks">查看精选推荐</a>
+        <a class="btn btn-ghost" href="#guide">了解选品逻辑</a>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1522542550221-31fd19575a2d?w=900&q=80" alt="日韩精品一区xxxx栏目导览配图：桌面上的城市杂志与设计手册" loading="lazy">
+      <figcaption>日韩精品一区导览：以内容分类与体验细节为主线</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="picks" class="wrap">
+  <div class="sec-head">
+    <h2>日韩精品一区xxxx精选栏目</h2>
+    <p class="lead">按内容属性拆分为四个常驻栏目，每个栏目围绕日韩精品一区的不同侧重点展开，配有标签筛选与收藏状态，方便回看。</p>
+  </div>
+
+  <div class="toolbar" role="group" aria-label="栏目标签筛选">
+    <button class="chip active" data-filter="all">全部</button>
+    <button class="chip" data-filter="trend">趋势观察</button>
+    <button class="chip" data-filter="craft">细节工艺</button>
+    <button class="chip" data-filter="life">生活方式</button>
+    <button class="chip" data-filter="pick">编辑选择</button>
+  </div>
+
+  <div class="grid g2">
+    <article class="card" data-cat="trend">
+      <span class="tag">趋势观察</span>
+      <h3>日韩精品一区的季节选题节奏</h3>
+      <p>日韩精品一区xxxx的栏目在季节更替时调整排序，把当期关注度较高的内容前置，让读者在首屏即可看到重点。整理节奏通常按季度复核，兼顾长期阅读与当期热点的平衡。</p>
+      <span class="meta">更新于 2026/12/3 · 阅读约 6 分钟</span>
+      <div class="actions">
+        <button class="act like" data-count="42">赞同 <b>42</b></button>
+        <button class="act save">收藏</button>
+        <button class="act copy">复制链接</button>
+      </div>
+    </article>
+
+    <article class="card" data-cat="craft">
+      <span class="tag">细节工艺</span>
+      <h3>从版式到配色：日韩精品一区的视觉语言</h3>
+      <p>日韩精品一区在排版上偏向留白与层级清晰的版式，配色多取自低饱和蓝绿与暖色点缀。这种处理让日韩精品一区xxxx的内容在长阅读时仍然保持较低疲劳度，也便于跨设备呈现。</p>
+      <span class="meta">更新于 2026/12/1 · 阅读约 7 分钟</span>
+      <div class="actions">
+        <button class="act like" data-count="36">赞同 <b>36</b></button>
+        <button class="act save">收藏</button>
+        <button class="act copy">复制链接</button>
+      </div>
+    </article>
+
+    <article class="card" data-cat="life">
+      <span class="tag">生活方式</span>
+      <h3>日韩精品一区xxxx与日常浏览习惯</h3>
+      <p>越来越多读者在通勤与午休时段浏览日韩精品一区的内容，节奏偏轻、单篇信息密度适中是主要诉求。栏目据此调整了段落长度与图片比例，让日韩精品一区在移动端阅读更连贯。</p>
+      <span class="meta">更新于 2026/11/28 · 阅读约 5 分钟</span>
+      <div class="actions">
+        <button class="act like" data-count="58">赞同 <b>58</b></button>
+        <button class="act save">收藏</button>
+        <button class="act copy">复制链接</button>
+      </div>
+    </article>
+
+    <article class="card" data-cat="pick">
+      <span class="tag">编辑选择</span>
+      <h3>本期日韩精品一区编辑关注清单</h3>
+      <p>编辑团队从日韩精品一区xxxx当期内容中挑出若干条目，覆盖栏目结构、内容更新与互动体验三个方面。清单每两周复核一次，保留仍具参考价值的条目，替换过期内容。</p>
+      <span class="meta">更新于 2026/11/25 · 阅读约 4 分钟</span>
+      <div class="actions">
+        <button class="act like" data-count="71">赞同 <b>71</b></button>
+        <button class="act save">收藏</button>
+        <button class="act copy">复制链接</button>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="guide" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>日韩精品一区xxxx的选品逻辑</h2>
+      <p class="lead">一个内容板块要有稳定的判断标准，日韩精品一区的取舍主要围绕可读性、信息完整度与更新持续性三点展开。</p>
+    </div>
+    <div class="grid g3">
+      <div class="card">
+        <h3>一、可读性优先</h3>
+        <p>日韩精品一区xxxx优先收录段落结构清楚、标题层级明确的内容。单段长度控制在合理区间，避免密集堆砌，使阅读节奏在手机与桌面端都保持顺畅。</p>
+      </div>
+      <div class="card">
+        <h3>二、信息完整度</h3>
+        <p>日韩精品一区对条目的完整度有基本要求：标题、摘要与正文之间需要保持一致，图片说明与正文语境对应，避免出现信息缺口或理解断层。</p>
+      </div>
+      <div class="card">
+        <h3>三、更新持续性</h3>
+        <p>日韩精品一区xxxx关注长期更新而非一次性发布。栏目维护者按周期复核内容，对已过时的描述进行修正，让日韩精品一区始终保持可用的参考价值。</p>
+      </div>
+    </div>
+
+    <div style="margin-top:2.4rem" class="grid g2">
+      <div>
+        <h3>内容复核的时间线</h3>
+        <ul class="timeline">
+          <li><strong>季度初</strong>：梳理日韩精品一区的栏目结构，确认当期重点方向与排序规则。</li>
+          <li><strong>季度中</strong>：按周整理新条目，标注更新日期与阅读时长，便于读者判断新鲜度。</li>
+          <li><strong>季度末</strong>：复核日韩精品一区xxxx的历史条目，替换过时信息，保留仍具参考价值的部分。</li>
+          <li><strong>年度回顾</strong>：汇总全年内容，形成一份面向读者的导览清单。</li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=900&q=80" alt="日韩精品一区xxxx选品逻辑配图：书架与阅读资料的整理场景" loading="lazy">
+        <figcaption>日韩精品一区的复核流程，强调持续维护而非一次性堆叠</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="scene" class="wrap">
+  <div class="sec-head">
+    <h2>日韩精品一区xxxx的使用场景</h2>
+    <p class="lead">不同读者进入日韩精品一区的目的并不相同，栏目因此提供多种入口：筛选、收藏、跳转与问答，覆盖常见的几种浏览路径。</p>
+  </div>
+  <div class="grid g4">
+    <div class="card">
+      <h3>通勤速览</h3>
+      <p>利用碎片时间查看日韩精品一区xxxx的当期推荐，按标签快速定位，几分钟即可掌握大致方向。</p>
+    </div>
+    <div class="card">
+      <h3>深度阅读</h3>
+      <p>在桌面端阅读日韩精品一区的长文栏目，配合清晰的段间距与图片说明，获得完整的信息脉络。</p>
+    </div>
+    <div class="card">
+      <h3>回看收藏</h3>
+      <p>把日韩精品一区中有参考价值的条目加入收藏，之后从收藏状态直接识别，减少重复查找。</p>
+    </div>
+    <div class="card">
+      <h3>分享给朋友</h3>
+      <p>复制日韩精品一区xxxx当前条目的链接，通过站内提示确认已复制，再粘贴到常用的聊天工具中。</p>
+    </div>
+  </div>
+
+  <div class="stat-row" style="margin-top:2rem">
+    <div class="stat"><b>4</b><span>常驻栏目</span></div>
+    <div class="stat"><b>120+</b><span>已整理条目</span></div>
+    <div class="stat"><b>季度</b><span>内容复核周期</span></div>
+    <div class="stat"><b>2026</b><span>导览版本年份</span></div>
+  </div>
+</section>
+
+<section id="notes" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>日韩精品一区xxxx专题资讯</h2>
+      <p class="lead">以下为日韩精品一区近期整理的专题与观察记录，内容围绕栏目运营、阅读体验与内容维护展开。</p>
+    </div>
+    <div class="grid g2">
+      <article class="card">
+        <h3>专题：日韩精品一区的移动端阅读优化</h3>
+        <p>移动端访问占比持续上升，日韩精品一区xxxx据此调整了导航折叠、字号与行距的自适应策略。视口设置与相对单位的使用，让日韩精品一区在小屏设备上也能保持良好的阅读节奏。</p>
+      </article>
+      <article class="card">
+        <h3>观察：标签体系如何提升检索效率</h3>
+        <p>日韩精品一区引入标签筛选后，读者可先按内容属性缩小范围，再阅读具体条目。标签与正文描述保持对应，避免出现标签含义与内容不一致的情况。</p>
+      </article>
+      <article class="card">
+        <h3>记录：年度内容复核结果</h3>
+        <p>本轮复核覆盖日韩精品一区xxxx的大部分常驻条目，对描述过期、图片说明不准确的部分进行了修订，同时保留仍具参考价值的日韩精品一区内容。</p>
+      </article>
+      <article class="card">
+        <h3>说明：内容来源与编辑原则</h3>
+        <p>日韩精品一区的内容以站内整理与编辑观察为主，强调结构清晰与描述一致。编辑原则要求标题、摘要与正文语境统一，图片说明与所在段落内容对应。</p>
+      </article>
+    </div>
+    <blockquote class="quote" style="margin-top:2rem">
+      日韩精品一区xxxx的定位是内容导览：把分散的信息整理成可读、可回看的结构，而不是追求单次的信息堆叠。
+    </blockquote>
+  </div>
+</section>
+
+<section id="faq" class="wrap">
+  <div class="sec-head">
+    <h2>日韩精品一区xxxx常见问答</h2>
+    <p class="lead">整理读者关于日韩精品一区的常见疑问，点击问题即可展开查看说明。</p>
+  </div>
+
+  <div class="faq-item">
+    <button class="faq-q" aria-expanded="false">日韩精品一区xxxx主要收录哪类内容？</button>
+    <div class="faq-a">主要围绕趋势观察、细节工艺、生活方式与编辑选择四类，按栏目划分并在页内提供标签筛选，方便按需查看日韩精品一区的条目。</div>
+  </div>
+  <div class="faq-item">
+    <button class="faq-q" aria-expanded="false">栏目更新频率是怎样的？</button>
+    <div class="faq-a">日韩精品一区按季度复核整体结构，日常以周为单位整理新条目。更新日期会标注在条目下方，方便读者判断内容的新鲜程度。</div>
+  </div>
+  <div class="faq-item">
+    <button class="faq-q" aria-expanded="false">收藏与赞同有什么作用？</button>
+    <div class="faq-a">赞同数量反映当期条目的关注度，收藏状态用于标记希望回看的内容。两者都只在前端保存当前状态，便于日韩精品一区xxxx的读者快速识别已浏览与待回看的条目。</div>
+  </div>
+  <div class="faq-item">
+    <button class="faq-q" aria-expanded="false">复制链接后如何使用？</button>
+    <div class="faq-a">点击复制后会出现提示，确认链接已复制到剪贴板，随后可粘贴到聊天工具或笔记中。日韩精品一区的链接指向页内对应位置，打开后可快速定位到相关段落。</div>
+  </div>
+  <div class="faq-item">
+    <button class="faq-q" aria-expanded="false">移动端浏览体验如何？</button>
+    <div class="faq-a">页面采用响应式布局，导航在窄屏下折叠为菜单按钮，图片按容器宽度自适应。日韩精品一区xxxx的字号与行距随屏幕变化，保持移动端优先的阅读体验。</div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>日韩精品一区xxxx</h3>
+        <p>日韩精品一区内容导览站点，围绕栏目结构、选品逻辑与阅读体验进行整理，为读者提供清晰的内容入口与回看路径。站内描述以内容整理与编辑观察为主。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul style="list-style:none;padding:0;margin:0">
+          <li><a href="#intro">栏目概览</a></li>
+          <li><a href="#picks">精选推荐</a></li>
+          <li><a href="#guide">选品逻辑</a></li>
+          <li><a href="#scene">使用场景</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容说明</h3>
+        <ul style="list-style:none;padding:0;margin:0">
+          <li><a href="#notes">专题资讯</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li>内容复核：按季度进行</li>
+          <li>导览版本：2026 年</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 日韩精品一区xxxx · 内容导览</span>
+      <span>页面内容为栏目整理与编辑观察</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle=document.getElementById('navToggle');
+  var navList=document.querySelector('#mainNav ul');
+  toggle.addEventListener('click',function(){
+    var open=navList.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.textContent=open?'收起':'菜单';
+  });
+  navList.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      navList.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent='菜单';
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast'),timer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  /* 标签筛选 */
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('[data-cat]');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      var f=chip.getAttribute('data-filter');
+      cards.forEach(function(card){
+        var show=(f==='all'||card.getAttribute('data-cat')===f);
+        card.style.display=show?'':'none';
+      });
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var b=btn.querySelector('b');
+      var n=parseInt(b.textContent,10);
+      var on=btn.classList.toggle('on');
+      b.textContent=on?n+1:n-1;
+      showToast(on?'已赞同，感谢反馈':'已取消赞同');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.textContent=on?'已收藏':'收藏';
+      showToast(on?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var url=window.location.href;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制');
+        }).catch(function(){fallbackCopy(url);});
+      }else{
+        fallbackCopy(url);
+      }
+    });
+  });
+  function fallbackCopy(text){
+    var ta=document.createElement('textarea');
+    ta.value=text;
+    ta.style.position='fixed';
+    ta.style.opacity='0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{document.execCommand('copy');showToast('链接已复制');}
+    catch(e){showToast('复制失败，请手动复制地址栏');}
+    document.body.removeChild(ta);
+  }
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>480){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"日韩精品一区xxxx",
+  "alternateName":"日韩精品一区内容导览",
+  "url":"https://example.com/",
+  "description":"日韩精品一区xxxx内容导览站，介绍日韩精品一区的栏目划分、选品逻辑与阅读体验。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"日韩精品一区xxxx",
+    "description":"日韩精品一区内容整理与导览"
+  }
+}
+</script>
+</body>
+</html>
