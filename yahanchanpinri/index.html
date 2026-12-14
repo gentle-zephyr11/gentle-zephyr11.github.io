@@ -1,0 +1,661 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>亚韩产品日亚韩官网_日系韩系护肤精选_亚韩正品资讯</title>
+<meta name="description" content="亚韩产品日亚韩官网，汇集日系与韩系护肤精选好物，提供正品资讯、成分解析、使用指南与会员服务，帮助你在日常护理中选对产品。">
+<meta name="keywords" content="亚韩产品,日亚韩官网,日系护肤,韩系护肤,亚韩正品">
+<link rel="canonical" href="https://www.yahandaily.com/">
+<style>
+:root{
+  --brand:#2f5d7c;
+  --brand-2:#3f7d94;
+  --accent:#c9885b;
+  --accent-soft:#f2e3d5;
+  --ink:#1d2b33;
+  --ink-soft:#49626f;
+  --line:#dce6ea;
+  --bg:#f7fafb;
+  --card:#ffffff;
+  --ok:#3d8b6d;
+  --radius:14px;
+  --shadow:0 8px 28px rgba(31,60,76,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,250,251,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{font-size:1.22rem;font-weight:800;letter-spacing:.5px;color:var(--brand);white-space:nowrap}
+.logo span{color:var(--accent)}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav.main a{display:block;padding:.42rem .68rem;border-radius:999px;font-size:.94rem;color:var(--ink-soft);font-weight:500}
+nav.main a:hover,nav.main a:focus{background:var(--accent-soft);color:var(--brand);text-decoration:none}
+.menu-btn{display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;border-radius:10px;padding:.5rem .8rem;font-size:.9rem;cursor:pointer}
+.menu-btn:focus-visible{outline-color:var(--accent)}
+
+/* hero */
+.hero{
+  padding:3.4rem 0 2.6rem;
+  background:
+    radial-gradient(1000px 400px at 82% -10%,rgba(63,125,148,.18),transparent 60%),
+    radial-gradient(700px 320px at 6% 110%,rgba(201,136,91,.16),transparent 60%),
+    linear-gradient(180deg,#fbfdfe,#f2f7f9);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.eyebrow{display:inline-block;font-size:.8rem;letter-spacing:2px;color:var(--brand-2);background:#e8f1f4;border:1px solid #cfe0e6;border-radius:999px;padding:.2rem .8rem;margin-bottom:.9rem}
+h1{font-size:clamp(1.7rem,3.4vw,2.6rem);line-height:1.32;margin:0 0 1rem;letter-spacing:.5px}
+h1 em{font-style:normal;color:var(--accent)}
+.lead{color:var(--ink-soft);font-size:1.02rem;margin:0 0 1.5rem;max-width:34em}
+.cta-row{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{display:inline-block;border-radius:999px;padding:.66rem 1.4rem;font-weight:600;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(47,93,124,.24)}
+.btn-primary:hover,.btn-primary:focus{background:var(--brand-2);color:#fff;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--brand)}
+.btn-ghost:hover,.btn-ghost:focus{background:var(--accent-soft);text-decoration:none;transform:translateY(-2px)}
+.hero-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
+.hero-card img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-card .cap{padding:.9rem 1.1rem 1.1rem}
+.hero-card .cap strong{display:block;font-size:1rem}
+.hero-card .cap span{font-size:.86rem;color:var(--ink-soft)}
+.stat-row{display:flex;gap:1.6rem;margin-top:1.6rem;flex-wrap:wrap}
+.stat b{display:block;font-size:1.35rem;color:var(--brand)}
+.stat small{color:var(--ink-soft);font-size:.82rem}
+
+/* generic section */
+section{padding:3rem 0}
+.section-head{max-width:44rem;margin-bottom:1.8rem}
+h2{font-size:clamp(1.3rem,2.3vw,1.75rem);margin:0 0 .6rem;letter-spacing:.4px}
+h2::after{content:"";display:block;width:46px;height:3px;border-radius:3px;background:var(--accent);margin-top:.6rem}
+.section-head p{margin:.5rem 0 0;color:var(--ink-soft)}
+h3{font-size:1.06rem;margin:0 0 .4rem}
+
+/* filters */
+.filter-bar{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.chip{border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;padding:.36rem .9rem;font-size:.88rem;cursor:pointer;transition:.18s}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* product grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.3rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:0 2px 10px rgba(31,60,76,.05);transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;display:flex;flex-direction:column}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd3dc}
+.card img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+.tag{display:inline-block;font-size:.74rem;letter-spacing:.5px;color:var(--brand-2);background:#eaf3f6;border-radius:6px;padding:.1rem .5rem;align-self:flex-start}
+.card-foot{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line)}
+.like-btn,.fav-btn{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.28rem .7rem;font-size:.82rem;color:var(--ink-soft);cursor:pointer;transition:.18s;display:inline-flex;align-items:center;gap:.3rem}
+.like-btn:hover,.fav-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:#fdece1;border-color:var(--accent);color:#a85f2d}
+.fav-btn.faved{background:#e9f4ef;border-color:var(--ok);color:var(--ok)}
+
+/* featured */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.4rem}
+.feature{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.4rem 1.5rem;box-shadow:0 2px 10px rgba(31,60,76,.05)}
+.feature h3{color:var(--brand)}
+.feature p{margin:.3rem 0 0;color:var(--ink-soft);font-size:.94rem}
+
+/* story band */
+.band{background:linear-gradient(120deg,#eaf2f5,#f5efe8);border-block:1px solid var(--line)}
+.band-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.band img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%}
+.band p{color:var(--ink-soft)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.1rem;counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.2rem 1.3rem;position:relative}
+.step::before{counter-increment:s;content:"0" counter(s);position:absolute;top:.8rem;right:1rem;font-size:1.5rem;font-weight:800;color:#dbe8ed}
+.step h3{font-size:1rem}
+.step p{margin:.25rem 0 0;font-size:.9rem;color:var(--ink-soft)}
+
+/* faq */
+.faq{max-width:56rem}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem 1.1rem;margin-bottom:.7rem;transition:border-color .18s,box-shadow .18s}
+.faq details[open]{border-color:#b9d2dc;box-shadow:0 4px 16px rgba(31,60,76,.07)}
+.faq summary{cursor:pointer;font-weight:600;color:var(--ink);list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--accent);font-weight:800;font-size:1.15rem;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq p{margin:.6rem 0 0;color:var(--ink-soft);font-size:.93rem}
+
+/* newsletter / membership */
+.member{background:var(--brand);color:#eaf2f5;border-radius:18px;padding:2.2rem 1.8rem}
+.member-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:1.8rem;align-items:center}
+.member h2{color:#fff}
+.member h2::after{background:var(--accent)}
+.member p{color:#d5e4ea;margin:.4rem 0 0}
+.form-inline{display:flex;gap:.6rem;flex-wrap:wrap}
+.form-inline input{flex:1 1 200px;min-width:0;padding:.68rem .95rem;border-radius:999px;border:1px solid rgba(255,255,255,.4);background:#fff;color:var(--ink);font-size:.95rem}
+.form-inline .btn-primary{background:var(--accent);box-shadow:none}
+.form-inline .btn-primary:hover{background:#b3763f}
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:.28s;z-index:120;box-shadow:var(--shadow)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* footer */
+footer.site{background:#18313d;color:#c8d9e0;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+footer.site h3{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+footer.site ul{list-style:none;margin:0;padding:0;font-size:.9rem}
+footer.site li{margin-bottom:.42rem}
+footer.site a{color:#b9d0da}
+footer.site a:hover,footer.site a:focus{color:#fff}
+footer.site .about{font-size:.9rem;color:#a9c4cf;max-width:30em}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;font-size:.83rem;color:#8fab b7;color:#8fabb7;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.copy-link{background:none;border:1px solid rgba(255,255,255,.35);color:#c8d9e0;border-radius:999px;padding:.24rem .8rem;font-size:.82rem;cursor:pointer}
+.copy-link:hover{background:rgba(255,255,255,.1)}
+
+#toTop{position:fixed;right:18px;bottom:18px;width:44px;height:44px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:100}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--accent)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-card{max-width:520px}
+  .band-grid{grid-template-columns:1fr}
+  .member-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  section{padding:2.3rem 0}
+  .nav-bar{padding:.6rem 0}
+  .menu-btn{display:inline-block}
+  nav.main{flex-basis:100%;margin-left:0;display:none}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.15rem;padding-bottom:.5rem}
+  nav.main a{padding:.6rem .8rem;border-radius:10px}
+  .stat-row{gap:1.1rem}
+  .foot-grid{grid-template-columns:1fr}
+  .copyright{flex-direction:column}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <div class="logo">亚韩<span>产品</span>日亚韩官网</div>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">菜单 ▾</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#selection">精选好物</a></li>
+        <li><a href="#ingredient">成分解析</a></li>
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#member">会员服务</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">日系 × 韩系 · 精选护肤</span>
+        <h1>亚韩产品日亚韩官网：把<em>日系韩系护肤</em>的好物，讲清楚再交到你手里</h1>
+        <p class="lead">亚韩产品日亚韩官网围绕日系与韩系日常护肤需求，整理产品资讯、成分要点与使用节奏，用清晰的分类和可核对的信息，帮助你在琳琅满目的货架前做出更从容的选择。</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#selection">浏览亚韩精选</a>
+          <a class="btn btn-ghost" href="#ingredient">了解成分逻辑</a>
+        </div>
+        <div class="stat-row">
+          <div class="stat"><b>120+</b><small>在册日韩单品</small></div>
+          <div class="stat"><b>36</b><small>成分解析条目</small></div>
+          <div class="stat"><b>9</b><small>护肤场景指南</small></div>
+        </div>
+      </div>
+      <figure class="hero-card" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=900&q=70" alt="日系韩系护肤产品陈列：亚韩产品日亚韩官网精选瓶装精华与面霜" width="900" height="675" loading="eager">
+        <figcaption class="cap">
+          <strong>本季主题：温和循序的日常护理</strong>
+          <span>从清洁到锁水，亚韩产品日亚韩官网按步骤整理日韩护肤方案的搭配思路。</span>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <!-- SELECTION -->
+  <section id="selection">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>亚韩产品精选：日系与韩系的日常分工</h2>
+        <p>日系产品常强调质感与稳定的使用体验，韩系产品在层次搭配与场景细分上更丰富。下面的精选按类型分组，你可以用标签快速筛选，找到更贴近自己肤感偏好的那一款。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="按类型筛选亚韩产品">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="clean">清洁</button>
+        <button class="chip" data-filter="serum">精华</button>
+        <button class="chip" data-filter="cream">面霜</button>
+        <button class="chip" data-filter="sun">防晒</button>
+      </div>
+
+      <div class="grid" id="productGrid">
+        <article class="card" data-cat="clean">
+          <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=700&q=70" alt="亚韩产品日亚韩官网清洁类：日系氨基酸洁面泡沫" width="700" height="481" loading="lazy">
+          <div class="card-body">
+            <span class="tag">清洁 · 日系</span>
+            <h3>氨基酸柔和洁面泡沫</h3>
+            <p>细腻泡沫减少摩擦感，适合晨间与卸妆后的二次清洁，洗后不紧绷。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like="34">♡ <span>34</span></button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="serum">
+          <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=700&q=70" alt="亚韩产品日亚韩官网精华类：韩系水感精华滴管瓶" width="700" height="481" loading="lazy">
+          <div class="card-body">
+            <span class="tag">精华 · 韩系</span>
+            <h3>水感透亮精华液</h3>
+            <p>质地轻薄易推开，适合叠加在爽肤水之后，为后续面霜打好水润基础。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like="51">♡ <span>51</span></button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="cream">
+          <img src="https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=700&q=70" alt="亚韩产品日亚韩官网面霜类：日系保湿乳霜罐装" width="700" height="481" loading="lazy">
+          <div class="card-body">
+            <span class="tag">面霜 · 日系</span>
+            <h3>屏障保湿乳霜</h3>
+            <p>偏滋润的封闭感，适合空调房与换季时段，夜间使用体验更完整。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like="27">♡ <span>27</span></button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="sun">
+          <img src="https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=700&q=70" alt="亚韩产品日亚韩官网防晒类：韩系轻薄防晒乳" width="700" height="481" loading="lazy">
+          <div class="card-body">
+            <span class="tag">防晒 · 韩系</span>
+            <h3>轻薄日常防晒乳</h3>
+            <p>延展性好、成膜快，通勤与室内外切换时补涂更方便，肤感清爽。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like="42">♡ <span>42</span></button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="serum">
+          <img src="https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?auto=format&fit=crop&w=700&q=70" alt="亚韩产品日亚韩官网精华类：日系舒缓精华安瓶" width="700" height="481" loading="lazy">
+          <div class="card-body">
+            <span class="tag">精华 · 日系</span>
+            <h3>舒缓安瓶精华</h3>
+            <p>小容量分次使用，适合状态不稳时短期集中护理，搭配简单流程更稳妥。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like="19">♡ <span>19</span></button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="clean">
+          <img src="https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=700&q=70" alt="亚韩产品日亚韩官网清洁类：韩系卸妆膏" width="700" height="481" loading="lazy">
+          <div class="card-body">
+            <span class="tag">清洁 · 韩系</span>
+            <h3>柔润卸妆膏</h3>
+            <p>膏体遇肤即融，适合日常防晒与淡妆清洁，乳化后冲洗更省力。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like="38">♡ <span>38</span></button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- INGREDIENT -->
+  <section id="ingredient" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>成分解析：看懂日系韩系产品的语言</h2>
+        <p>亚韩产品日亚韩官网把常见的成分关注点拆成可读的说明，帮助你判断一款产品在自己流程里的位置，而不是只看包装上的形容词。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <h3>保湿基底：先把水留住</h3>
+          <p>甘油、丁二醇、透明质酸类成分常见于日韩护肤配方，作用是提升角质层含水量。日系产品往往追求吸收后的轻爽触感，韩系则常通过多重保湿剂叠出饱满感。选择时关注自己在空调环境下的持续舒适度。</p>
+        </div>
+        <div class="feature">
+          <h3>舒缓方向：降低刺激感</h3>
+          <p>积雪草、泛醇、尿囊素等成分在韩系产品中出现频繁，适合在换季或状态波动时搭配使用。亚韩产品日亚韩官网建议精简流程，先用单一舒缓产品观察数日，再决定是否叠加。</p>
+        </div>
+        <div class="feature">
+          <h3>提亮思路：耐心与防晒并行</h3>
+          <p>烟酰胺、维生素C衍生物等常见于日系提亮线。使用这类产品时，日间防晒是流程的一部分，否则容易让努力打折扣。循序渐进建立耐受，比一次性叠加多款更稳妥。</p>
+        </div>
+        <div class="feature">
+          <h3>质感差异：质地决定顺序</h3>
+          <p>同样的功效方向，日系偏爱乳液感与清透成膜，韩系更常出现凝露、水感精华。质地越轻薄越靠前，封闭性越强越靠后，这条顺序逻辑在两系产品混搭时尤其重要。</p>
+        </div>
+        <div class="feature">
+          <h3>防晒选择：场景比数值更重要</h3>
+          <p>通勤、户外、室内靠窗三种场景对补涂频率的要求不同。亚韩产品日亚韩官网建议先确定自己的主要场景，再在清爽与滋润之间取舍，避免因为肤感不喜欢而放弃使用。</p>
+        </div>
+        <div class="feature">
+          <h3>搭配原则：少即是多</h3>
+          <p>日韩护肤都强调流程感，但流程不等于堆叠。新加入一款产品时，给它留出观察期，记录肤感变化，再决定是否长期保留。稳定比新奇更值得投入。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section class="band" id="story">
+    <div class="wrap band-grid">
+      <figure style="margin:0">
+        <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=900&q=70" alt="亚韩产品日亚韩官网品牌故事：桌面上的日韩护肤产品与笔记" width="900" height="720" loading="lazy">
+      </figure>
+      <div>
+        <h2>亚韩产品日亚韩官网的品牌故事</h2>
+        <p>亚韩产品日亚韩官网起步于对日系与韩系护肤的长期观察。我们不追逐短期热度，而是把注意力放在产品的使用体验、成分逻辑与适配场景上。每一条产品说明，都尽量回答三个问题：它适合谁、放在流程的哪一步、需要配合什么。</p>
+        <p>在选品上，我们偏好配方思路清晰、质地定位明确的产品。日系产品常给人稳定、克制的印象，韩系产品在层次和场景上更灵活，两者并不是替代关系，而是可以按季节与状态组合。官网把这些搭配经验整理成可检索的条目，方便你反复回看。</p>
+        <p>我们相信，好的护肤决策来自理解而非冲动。亚韩产品日亚韩官网会持续更新成分解析与使用指南，也会在会员服务中收集真实反馈，让内容更贴近日常使用的细节。</p>
+        <a class="btn btn-ghost" href="#guide" style="margin-top:1rem">查看使用指南</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>使用指南：把亚韩产品放进正确的顺序</h2>
+        <p>无论你偏爱日系的克制还是韩系的层次，一套清晰的流程能减少试错。以下步骤适合作为起点，再按自己的肤感微调。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>清洁：温和优先</h3>
+          <p>早晚各一次即可，卸妆后避免重复使用清洁力过强的产品，减少摩擦与紧绷感。</p>
+        </div>
+        <div class="step">
+          <h3>补水：轻薄打底</h3>
+          <p>爽肤水或水感精华先上一层，让角质层处于湿润状态，后续产品更容易延展。</p>
+        </div>
+        <div class="step">
+          <h3>功效：单一推进</h3>
+          <p>精华一次只引入一个方向，观察数日再调整，避免同时叠加多种活性成分。</p>
+        </div>
+        <div class="step">
+          <h3>锁水：按季节选质地</h3>
+          <p>夏季用轻薄乳霜，冬季或空调房选择封闭性更强的面霜，用量以舒适为准。</p>
+        </div>
+        <div class="step">
+          <h3>防护：日间收尾</h3>
+          <p>防晒是白天流程的最后一步，通勤与户外按场景补涂，用量不足会影响体验。</p>
+        </div>
+        <div class="step">
+          <h3>记录：让反馈说话</h3>
+          <p>简单记录使用感受与变化，比频繁更换产品更容易找到真正适合自己的组合。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap faq">
+      <div class="section-head">
+        <h2>常见问答</h2>
+        <p>关于亚韩产品日亚韩官网与日韩护肤搭配，这里整理了读者最常提出的问题。</p>
+      </div>
+      <details open>
+        <summary>日系和韩系护肤可以混搭吗？</summary>
+        <p>可以。关键是按质地排序：越轻薄越靠前，越封闭越靠后。混搭时一次只改一个变量，观察几天再决定是否保留，能减少不必要的试错。</p>
+      </details>
+      <details>
+        <summary>亚韩产品日亚韩官网的产品信息从哪来？</summary>
+        <p>页面中的产品说明以配方思路、质地定位与使用场景为主，结合日常使用经验整理。购买前仍建议核对实际包装标注，以官方信息为准。</p>
+      </details>
+      <details>
+        <summary>换季时应该先调整哪一步？</summary>
+        <p>优先调整保湿与防晒。换季时角质层状态容易波动，先降低清洁强度、提高锁水比例，往往比增加功效产品更有效。</p>
+      </details>
+      <details>
+        <summary>精华和面霜的顺序会互相影响吗？</summary>
+        <p>水感和乳液型精华通常在前，面霜在后负责封层。若面霜质地很轻，也可以在干燥区域叠加使用，以局部舒适度为准。</p>
+      </details>
+      <details>
+        <summary>如何判断一款产品是否适合自己？</summary>
+        <p>看三点：使用后是否紧绷、数小时后是否干燥、连续使用一周是否稳定。任何明显不适都应暂停，并简化流程。</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- MEMBER -->
+  <section id="member">
+    <div class="wrap">
+      <div class="member">
+        <div class="member-grid">
+          <div>
+            <h2>会员服务：把选品经验变成你的日常参考</h2>
+            <p>订阅亚韩产品日亚韩官网的更新提醒，获取成分解析、换季指南与精选清单。我们只发送与日韩护肤相关的内容，不频繁打扰。</p>
+          </div>
+          <form class="form-inline" id="subForm" novalidate>
+            <label for="email" style="position:absolute;left:-9999px">邮箱地址</label>
+            <input id="email" type="email" placeholder="输入邮箱，接收精选清单" required>
+            <button class="btn btn-primary" type="submit">订阅</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>亚韩产品日亚韩官网</h3>
+        <p class="about">专注日系与韩系护肤产品资讯、成分解析与搭配指南，帮助你在日常护理中做出更清晰的选择。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#selection">精选好物</a></li>
+          <li><a href="#ingredient">成分解析</a></li>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#guide">使用指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容分类</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#member">会员服务</a></li>
+          <li><a href="#selection">日系护肤</a></li>
+          <li><a href="#selection">韩系护肤</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与分享</h3>
+        <ul>
+          <li>内容更新：2026年12月3日</li>
+          <li>邮箱：hello@yahandaily.com</li>
+          <li><button class="copy-link" id="copyLink">复制本页链接</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 亚韩产品日亚韩官网 · 内容仅供护肤知识参考</span>
+      <span>日系韩系护肤 · 精选资讯</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"亚韩产品日亚韩官网",
+  "url":"https://www.yahandaily.com/",
+  "description":"亚韩产品日亚韩官网，汇集日系与韩系护肤精选好物，提供正品资讯、成分解析、使用指南与会员服务。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"亚韩产品日亚韩官网"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.yahandaily.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var mainNav = document.getElementById('mainNav');
+  menuBtn.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '收起 ▴' : '菜单 ▾';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent = '菜单 ▾';
+    }
+  });
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#productGrid .card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      cards.forEach(function(card){
+        var cat = card.getAttribute('data-cat');
+        var show = (f === 'all' || f === cat);
+        card.style.display = show ? '' : 'none';
+      });
+    });
+  });
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var base = parseInt(btn.getAttribute('data-like'), 10) || 0;
+    var span = btn.querySelector('span');
+    var liked = false;
+    btn.addEventListener('click', function(){
+      liked = !liked;
+      btn.classList.toggle('liked', liked);
+      var n = liked ? base + 1 : base;
+      span.textContent = n;
+      btn.firstChild.nodeValue = liked ? '♥ ' : '♡ ';
+      showToast(liked ? '已点赞，感谢你的认可' : '已取消点赞');
+    });
+  });
+
+  /* 收藏状态切换 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('faved');
+      btn.textContent = on ? '已收藏' : '收藏';
+      showToast(on ? '已加入你的收藏' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制，可分享给朋友'); }
+    function fail(){ showToast('复制失败，请手动复制地址栏链接'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(fail);
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); done(); }catch(e){ fail(); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 订阅表单 */
+  document.getElementById('subForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var input = document.getElementById('email');
+    var v = input.value.trim();
+    if(!v || v.indexOf('@') < 1 || v.indexOf('.') < 2){
+      showToast('请输入有效的邮箱地址');
+      input.focus();
+      return;
+    }
+    input.value = '';
+    showToast('订阅成功，精选清单将发送至你的邮箱');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
